@@ -1,4 +1,4 @@
-import { WebSdkPage } from "@/components/dashboard/web-sdk"
+import { WebSdkPage } from "@/components/modules/web-sdk"
 
 export default function Page() {
   return <WebSdkPage />

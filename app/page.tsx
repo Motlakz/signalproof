@@ -1,9 +1,9 @@
-import { Navbar } from "@/components/landing/navbar"
-import { Hero } from "@/components/landing/hero"
-import { DemoWalkthrough } from "@/components/landing/demo-walkthrough"
-import { PainSolution } from "@/components/landing/pain-solution"
-import { Outcomes } from "@/components/landing/outcomes"
-import { Footer } from "@/components/landing/footer"
+import { Navbar } from "@/components/marketing/navbar"
+import { Hero } from "@/components/marketing/hero"
+import { DemoWalkthrough } from "@/components/marketing/demo-walkthrough"
+import { PainSolution } from "@/components/marketing/pain-solution"
+import { Outcomes } from "@/components/marketing/outcomes"
+import { Footer } from "@/components/marketing/footer"
 
 export default function LandingPage() {
   return (

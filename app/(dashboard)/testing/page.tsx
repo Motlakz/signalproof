@@ -1,4 +1,4 @@
-import { TestingPage } from "@/components/dashboard/testing"
+import { TestingPage } from "@/components/modules/testing"
 
 export default function Page() {
   return <TestingPage />

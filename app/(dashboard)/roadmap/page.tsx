@@ -1,4 +1,4 @@
-import { RoadmapPage } from "@/components/dashboard/roadmap"
+import { RoadmapPage } from "@/components/modules/roadmap"
 
 export default function Page() {
   return <RoadmapPage />
