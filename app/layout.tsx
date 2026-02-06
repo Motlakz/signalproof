@@ -15,9 +15,9 @@ const quicksand = Quicksand({
 })
 
 export const metadata: Metadata = {
-  title: "OpsHub - Product Intelligence System",
+  title: "SignalTrace - Product Intelligence System",
   description:
-    "Unified product intelligence: support, feedback, feature requests, analytics, roadmap, and more.",
+    "Show me which user pain is worth fixing -- and prove it mattered. Connect user behavior, support, product decisions, and shipped outcomes in one system.",
 }
 
 export const viewport: Viewport = {
