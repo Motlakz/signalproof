@@ -10,6 +10,7 @@ import {
   Tag,
   Terminal,
   Smartphone,
+  Globe,
   Play,
   Puzzle,
   Settings,
@@ -42,6 +43,7 @@ const mainNav = [
 const toolsNav = [
   { id: "testing", label: "Testing", icon: Terminal },
   { id: "mobile-sdk", label: "Mobile SDK", icon: Smartphone },
+  { id: "web-sdk", label: "Web SDK", icon: Globe },
   { id: "replay", label: "Replay Center", icon: Play },
 ]
 

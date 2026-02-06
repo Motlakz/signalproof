@@ -6,6 +6,17 @@ import { TopBar } from "@/components/top-bar"
 import { useApp } from "@/lib/app-context"
 import { OverviewPage } from "@/components/pages/overview-page"
 import { SupportPage } from "@/components/pages/support-page"
+import { FeedbackPage } from "@/components/pages/feedback-page"
+import { SuggestionsPage } from "@/components/pages/suggestions-page"
+import { AnalyticsPage } from "@/components/pages/analytics-page"
+import { RoadmapPage } from "@/components/pages/roadmap-page"
+import { VersionsPage } from "@/components/pages/versions-page"
+import { WebSdkPage } from "@/components/pages/web-sdk-page"
+import { TestingPage } from "@/components/pages/testing-page"
+import { MobileSdkPage } from "@/components/pages/mobile-sdk-page"
+import { ReplayPage } from "@/components/pages/replay-page"
+import { IntegrationsPage } from "@/components/pages/integrations-page"
+import { SettingsPage } from "@/components/pages/settings-page"
 import { PlaceholderPage } from "@/components/pages/placeholder-page"
 
 const pages: Record<string, { title: string; description: string; accentClass?: string }> = {
@@ -17,6 +28,7 @@ const pages: Record<string, { title: string; description: string; accentClass?: 
   versions: { title: "Versions", description: "Release history and impact reporting" },
   testing: { title: "Testing", description: "Live console and event simulation" },
   "mobile-sdk": { title: "Mobile SDK", description: "Client integration templates and previewer" },
+  "web-sdk": { title: "Web SDK", description: "Web integration templates, widgets, and previewer" },
   replay: { title: "Replay Center", description: "Event replay and time machine debugging" },
   integrations: { title: "Integrations", description: "Connected services and data sources" },
   settings: { title: "Settings", description: "Workspace configuration and team management" },
@@ -31,6 +43,50 @@ function PageRouter() {
 
   if (activePage === "support") {
     return <SupportPage />
+  }
+
+  if (activePage === "feedback") {
+    return <FeedbackPage />
+  }
+
+  if (activePage === "suggestions") {
+    return <SuggestionsPage />
+  }
+
+  if (activePage === "analytics") {
+    return <AnalyticsPage />
+  }
+
+  if (activePage === "roadmap") {
+    return <RoadmapPage />
+  }
+
+  if (activePage === "versions") {
+    return <VersionsPage />
+  }
+
+  if (activePage === "web-sdk") {
+    return <WebSdkPage />
+  }
+
+  if (activePage === "testing") {
+    return <TestingPage />
+  }
+
+  if (activePage === "mobile-sdk") {
+    return <MobileSdkPage />
+  }
+
+  if (activePage === "replay") {
+    return <ReplayPage />
+  }
+
+  if (activePage === "integrations") {
+    return <IntegrationsPage />
+  }
+
+  if (activePage === "settings") {
+    return <SettingsPage />
   }
 
   const config = pages[activePage]
