@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(git restore:*)",
+      "Bash(pnpm --version)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
