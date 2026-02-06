@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 225 20% 98%;
+    --foreground: 224 30% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 30% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 30% 10%;
+    --primary: 230 65% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 25% 93%;
+    --secondary-foreground: 224 30% 15%;
+    --muted: 220 18% 95%;
+    --muted-foreground: 220 12% 46%;
+    --accent: 214 25% 93%;
+    --accent-foreground: 224 30% 15%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 16% 90%;
+    --input: 220 16% 90%;
+    --ring: 230 65% 52%;
+    --chart-1: 230 65% 52%;
+    --chart-2: 340 65% 55%;
+    --chart-3: 30 85% 55%;
+    --chart-4: 262 60% 55%;
+    --chart-5: 186 70% 42%;
+    --radius: 0.625rem;
+
+    /* Module accent tokens */
+    --support: 340 65% 55%;
+    --support-foreground: 0 0% 100%;
+    --feedback: 30 85% 55%;
+    --feedback-foreground: 0 0% 100%;
+    --suggestions: 262 60% 55%;
+    --suggestions-foreground: 0 0% 100%;
+    --analytics: 186 70% 42%;
+    --analytics-foreground: 0 0% 100%;
+    --roadmap: 230 65% 52%;
+    --roadmap-foreground: 0 0% 100%;
+
+    --sidebar-background: 228 25% 14%;
+    --sidebar-foreground: 220 15% 85%;
+    --sidebar-primary: 230 65% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 228 20% 20%;
+    --sidebar-accent-foreground: 220 15% 92%;
+    --sidebar-border: 228 18% 22%;
+    --sidebar-ring: 230 65% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
