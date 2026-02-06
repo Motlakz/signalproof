@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 
 const navLinks = [
   { label: "How it works", href: "#demo" },
-  { label: "Why SignalTrace", href: "#why" },
+  { label: "Why signalproof", href: "#why" },
   { label: "Outcomes", href: "#outcomes" },
 ]
 
@@ -24,7 +24,7 @@ export function Navbar() {
               <circle cx="12" cy="12" r="3"/>
             </svg>
           </div>
-          <span className="font-heading text-lg font-bold text-[hsl(0,0%,95%)]">SignalTrace</span>
+          <span className="font-heading text-lg font-bold text-[hsl(0,0%,95%)]">signalproof</span>
         </Link>
 
         {/* Desktop nav */}

@@ -15,7 +15,7 @@ const quicksand = Quicksand({
 })
 
 export const metadata: Metadata = {
-  title: "SignalTrace - Product Intelligence System",
+  title: "signalproof - Product Intelligence System",
   description:
     "Show me which user pain is worth fixing -- and prove it mattered. Connect user behavior, support, product decisions, and shipped outcomes in one system.",
 }

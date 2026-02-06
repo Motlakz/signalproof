@@ -1,0 +1,13 @@
+{
+  "name": "@signalproof/config",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./index.js",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "*",
+    "tailwindcss": "*",
+    "eslint": "*"
+  }
+}

@@ -317,3 +317,179 @@ export const notifications: NotificationItem[] = [
   { id: "n3", title: "New feedback received", description: "5-star review on Addiction Untangled", read: true, timestamp: "2026-02-05T10:00:00Z" },
   { id: "n4", title: "Deploy complete", description: "v3.1.0 rolled out to 100% of users", read: true, timestamp: "2026-02-03T12:00:00Z" },
 ]
+
+// ===== APP IDEAS (Future Apps to Build) =====
+export type AppIdeaPriority = "low" | "medium" | "high" | "critical"
+export type AppIdeaTimeline = "now" | "soon" | "later" | "someday"
+export type AppIdeaStatus = "idea" | "research" | "validated" | "planned" | "on-hold"
+export type AppIdeaColor = "pink" | "orange" | "violet" | "blue" | "cyan" | "green" | "slate"
+
+export interface AppIdea {
+  id: string
+  appName: string
+  description: string
+  keywords: string[]
+  category: string
+  priority: AppIdeaPriority
+  timeline: AppIdeaTimeline
+  status: AppIdeaStatus
+  estimatedEffort: string
+  notes: string
+  createdAt: string
+  updatedAt: string
+  // Single color for the entire card
+  color: AppIdeaColor
+}
+
+export const appIdeas: AppIdea[] = [
+  {
+    id: "ID-001",
+    appName: "FocusFlow",
+    description: "A minimalist Pomodoro timer app with AI-powered focus suggestions. Tracks deep work sessions and provides personalized productivity insights.",
+    keywords: ["pomodoro", "productivity", "focus", "AI", "time tracking", "minimalist"],
+    category: "Productivity",
+    priority: "high",
+    timeline: "soon",
+    status: "validated",
+    estimatedEffort: "3-4 weeks",
+    notes: "Competitor research done. Focus on beautiful UI and minimal distractions. Need to integrate with calendar apps.",
+    createdAt: "2026-01-15T10:00:00Z",
+    updatedAt: "2026-02-05T14:30:00Z",
+    color: "violet"
+  },
+  {
+    id: "ID-002",
+    appName: "BudgetBuddy",
+    description: "Personal finance tracker with automatic categorization using AI. Visualizes spending patterns and predicts future expenses based on history.",
+    keywords: ["finance", "budgeting", "AI", "expenses", "visualization", "predictions"],
+    category: "Finance",
+    priority: "medium",
+    timeline: "later",
+    status: "research",
+    estimatedEffort: "4-5 weeks",
+    notes: "Need to research bank APIs and security requirements. Focus on privacy-first design.",
+    createdAt: "2026-01-20T16:20:00Z",
+    updatedAt: "2026-02-04T11:00:00Z",
+    color: "blue"
+  },
+  {
+    id: "ID-003",
+    appName: "MealMaster",
+    description: "Meal planning app that generates weekly meal plans based on dietary preferences, allergies, and budget. Includes grocery list generation and recipe suggestions.",
+    keywords: ["meal planning", "recipes", "groceries", "dietary", "budget", "AI suggestions"],
+    category: "Lifestyle",
+    priority: "high",
+    timeline: "now",
+    status: "planned",
+    estimatedEffort: "5-6 weeks",
+    notes: "Recipe API integration needed. Focus on quick setup time - users should see value in under 5 minutes.",
+    createdAt: "2026-02-01T09:45:00Z",
+    updatedAt: "2026-02-05T09:15:00Z",
+    color: "orange"
+  },
+  {
+    id: "ID-004",
+    appName: "SleepCycle",
+    description: "Smart alarm clock that wakes users during light sleep phase. Tracks sleep quality and provides insights on improving sleep hygiene.",
+    keywords: ["sleep", "alarm", "tracking", "health", "wellness", "smart wake"],
+    category: "Health",
+    priority: "critical",
+    timeline: "soon",
+    status: "validated",
+    estimatedEffort: "6-8 weeks",
+    notes: "Accelerometer and microphone access required. Need to test wake algorithms extensively.",
+    createdAt: "2026-01-10T08:00:00Z",
+    updatedAt: "2026-02-06T08:30:00Z",
+    color: "pink"
+  },
+  {
+    id: "ID-005",
+    appName: "CodeJournal",
+    description: "Developer journal for tracking daily coding progress, commits, and learning. Integrates with GitHub and provides streak tracking for coding habits.",
+    keywords: ["developer", "coding", "GitHub", "journal", "tracking", "habits"],
+    category: "Developer Tools",
+    priority: "medium",
+    timeline: "later",
+    status: "idea",
+    estimatedEffort: "3-4 weeks",
+    notes: "GitHub API integration is key. Focus on privacy - local-first storage of journal entries.",
+    createdAt: "2026-02-03T14:15:00Z",
+    updatedAt: "2026-02-03T14:15:00Z",
+    color: "cyan"
+  },
+  {
+    id: "ID-006",
+    appName: "HabitNest",
+    description: "Habit tracker with gamification and social features. Build streaks, earn badges, and compete with friends. Focus on positive habit formation.",
+    keywords: ["habits", "gamification", "social", "tracking", "streaks", "badges"],
+    category: "Lifestyle",
+    priority: "low",
+    timeline: "someday",
+    status: "idea",
+    estimatedEffort: "4-5 weeks",
+    notes: "Crowded market - need unique angle. Maybe focus on group challenges and accountability partnerships.",
+    createdAt: "2026-02-04T11:30:00Z",
+    updatedAt: "2026-02-04T11:30:00Z",
+    color: "green"
+  },
+  {
+    id: "ID-007",
+    appName: "MindfulMoments",
+    description: "Meditation and mindfulness app with personalized sessions based on mood and stress levels. Includes breathing exercises and sleep stories.",
+    keywords: ["meditation", "mindfulness", "stress", "breathing", "sleep", "wellness"],
+    category: "Wellness",
+    priority: "high",
+    timeline: "soon",
+    status: "research",
+    estimatedEffort: "5-6 weeks",
+    notes: "Content production is the bottleneck. Consider AI-generated sessions or partnerships with meditation teachers.",
+    createdAt: "2026-01-25T13:45:00Z",
+    updatedAt: "2026-02-05T16:45:00Z",
+    color: "violet"
+  },
+  {
+    id: "ID-008",
+    appName: "TaskForce",
+    description: "Project management app for indie hackers and solopreneurs. Simple, fast, focused on shipping. Integrates with popular tools like Notion and Linear.",
+    keywords: ["project management", "indie hackers", "tasks", "shipping", "integrations", "minimal"],
+    category: "Productivity",
+    priority: "medium",
+    timeline: "later",
+    status: "on-hold",
+    estimatedEffort: "6-7 weeks",
+    notes: "On hold - saturated market. Need to find a specific niche or unique approach.",
+    createdAt: "2026-01-18T10:00:00Z",
+    updatedAt: "2026-02-01T09:30:00Z",
+    color: "slate"
+  },
+  {
+    id: "ID-009",
+    appName: "FitTrack",
+    description: "All-in-one fitness tracker that combines workouts, nutrition, and progress photos. Uses AI to generate personalized workout plans based on goals.",
+    keywords: ["fitness", "workouts", "nutrition", "AI", "progress tracking", "personalization"],
+    category: "Health & Fitness",
+    priority: "critical",
+    timeline: "now",
+    status: "planned",
+    estimatedEffort: "7-9 weeks",
+    notes: "Complex app - start with MVP focused on one thing (either workouts OR nutrition). Progress photos feature is key differentiator.",
+    createdAt: "2026-01-12T08:00:00Z",
+    updatedAt: "2026-02-06T08:00:00Z",
+    color: "orange"
+  },
+  {
+    id: "ID-010",
+    appName: "LanguageLab",
+    description: "Language learning app using spaced repetition and AI conversations. Practice speaking with AI native speakers and get instant feedback.",
+    keywords: ["language", "learning", "AI", "spaced repetition", "conversation", "speaking"],
+    category: "Education",
+    priority: "high",
+    timeline: "soon",
+    status: "validated",
+    estimatedEffort: "8-10 weeks",
+    notes: "Speech recognition and AI conversation generation are the main challenges. Start with one language pair.",
+    createdAt: "2026-01-22T14:00:00Z",
+    updatedAt: "2026-02-05T12:00:00Z",
+    color: "blue"
+  }
+]

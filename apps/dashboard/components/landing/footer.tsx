@@ -44,7 +44,7 @@ export function Footer() {
                   <circle cx="12" cy="12" r="3"/>
                 </svg>
               </div>
-              <span className="font-heading text-lg font-bold text-[hsl(0,0%,95%)]">SignalTrace</span>
+              <span className="font-heading text-lg font-bold text-[hsl(0,0%,95%)]">signalproof</span>
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-[hsl(220,15%,50%)]">
               Product intelligence that connects user pain to product decisions to shipped outcomes.
@@ -70,7 +70,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-[hsl(228,18%,22%)] pt-8 md:flex-row">
           <span className="text-xs text-[hsl(220,15%,40%)]">
-            {`\u00A9 ${new Date().getFullYear()} SignalTrace. Transparency, Visibility, Accountability.`}
+            {`\u00A9 ${new Date().getFullYear()} signalproof. Transparency, Visibility, Accountability.`}
           </span>
           <div className="flex gap-6">
             <a href="#" className="text-xs text-[hsl(220,15%,40%)] hover:text-[hsl(220,15%,65%)]">Privacy</a>

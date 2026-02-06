@@ -30,7 +30,7 @@ export function PainSolution() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="text-center">
           <Badge variant="outline" className="mb-4 border-border px-3 py-1 text-xs font-medium text-muted-foreground">
-            Why SignalTrace
+            Why signalproof
           </Badge>
           <h2 className="font-heading text-3xl font-bold text-foreground sm:text-4xl">
             <span className="text-balance">

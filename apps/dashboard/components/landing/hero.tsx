@@ -32,7 +32,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-[hsl(220,15%,60%)] md:text-xl">
-            SignalTrace connects user behavior, support tickets, product decisions, and shipped outcomes into one system of record. Not better analytics. Not better support. Better decisions with proof.
+            signalproof connects user behavior, support tickets, product decisions, and shipped outcomes into one system of record. Not better analytics. Not better support. Better decisions with proof.
           </p>
 
           <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
@@ -67,7 +67,7 @@ export function Hero() {
               <div className="h-3 w-3 rounded-full bg-[hsl(40,60%,45%)]" />
               <div className="h-3 w-3 rounded-full bg-[hsl(120,40%,40%)]" />
               <div className="ml-4 flex-1 rounded-md bg-[hsl(228,18%,18%)] px-3 py-1 text-center text-xs text-[hsl(220,15%,45%)]">
-                signaltrace.app/dashboard/overview
+                signalproof.app/dashboard/overview
               </div>
             </div>
             {/* Dashboard preview content */}

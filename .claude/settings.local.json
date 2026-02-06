@@ -3,7 +3,8 @@
     "allow": [
       "Bash(mkdir:*)",
       "Bash(git restore:*)",
-      "Bash(pnpm --version)"
+      "Bash(pnpm --version)",
+      "Bash(bun install:*)"
     ],
     "deny": [],
     "ask": []

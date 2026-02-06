@@ -61,7 +61,7 @@ export function Outcomes() {
             Most tools observe. This system proves.
           </h3>
           <p className="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">
-            SignalTrace connects user actions, user pain, decisions, roadmap, and shipped outcomes into a single chain of accountability.
+            signalproof connects user actions, user pain, decisions, roadmap, and shipped outcomes into a single chain of accountability.
           </p>
         </div>
 

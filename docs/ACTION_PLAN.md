@@ -1,7 +1,7 @@
-# SIGNALTRACE — Unified Master Product Prompt
+# signalproof — Unified Master Product Prompt
 
 > **Version:** 3.0 (Final Consolidated)
-> **Purpose:** Single source of truth for generating a complete, production-grade SignalTrace prototype.
+> **Purpose:** Single source of truth for generating a complete, production-grade signalproof prototype.
 
 ---
 
@@ -268,22 +268,22 @@ This rebuild is organized into **6 phases** ordered by priority and dependencies
 
 ## 1. Product Vision & Philosophy
 
-**SignalTrace** is a **Product Intelligence System** — not another dashboard.
+**signalproof** is a **Product Intelligence System** — not another dashboard.
 
 > Your #1 Simplest Product Intelligence System.
 > Transparency. Visibility. Accountability.
 
 It is built around a single idea:
 
-> Every user interaction produces a signal. SignalTrace captures those signals, organizes them, and turns them into accountable decisions with proof.
+> Every user interaction produces a signal. signalproof captures those signals, organizes them, and turns them into accountable decisions with proof.
 
 This is **not** analytics, support, or roadmapping alone — it is **decision accountability with proof**. Support tickets, feedback, feature requests, roadmap tasks, analytics events, and release outcomes are all interconnected and traceable across time. Every shipped change has provenance. Every decision has a trail. Every outcome is measurable.
 
-**What SignalTrace replaces:**
+**What signalproof replaces:**
 
-SignalTrace unifies what would otherwise require Zendesk (support) + Canny (feature requests) + Jira (roadmap execution) + GA (analytics) + SiteBehaviour (heatmaps) — simplified, modernized, and integrated into one coherent experience.
+signalproof unifies what would otherwise require Zendesk (support) + Canny (feature requests) + Jira (roadmap execution) + GA (analytics) + SiteBehaviour (heatmaps) — simplified, modernized, and integrated into one coherent experience.
 
-**The single problem SignalTrace solves:**
+**The single problem signalproof solves:**
 
 > Show me which user pain is worth fixing — and prove it mattered.
 
@@ -367,13 +367,13 @@ User Action → Zustand (optimistic local state)
 Use pnpm workspaces. The structure must be preserved — never collapse into a flat folder.
 
 ```
-signaltrace/
+signalproof/
 ├─ apps/
 │  └─ dashboard/                    # Next.js SaaS Dashboard (primary app)
 │
 ├─ packages/
-│  ├─ sdk-web/                      # @signaltrace/web-sdk
-│  ├─ sdk-mobile/                   # @signaltrace/mobile-sdk
+│  ├─ sdk-web/                      # @signalproof/web-sdk
+│  ├─ sdk-mobile/                   # @signalproof/mobile-sdk
 │  ├─ types/                        # Shared TypeScript types
 │  ├─ validators/                   # Shared Zod schemas
 │  ├─ database/                     # Drizzle ORM schema + migrations + seed
@@ -515,8 +515,8 @@ apps/dashboard/
 - Animated dashboard preview
 
 **Problem Section:**
-- "Your tools observe. SignalTrace proves."
-- Three pain columns showing current reality vs. SignalTrace
+- "Your tools observe. signalproof proves."
+- Three pain columns showing current reality vs. signalproof
 
 **Decision Trail Section:**
 - Visual showing: Signal Detected → Pain Quantified → Decision Logged → Feature Shipped → Impact Measured → Loop Closed
@@ -539,7 +539,7 @@ apps/dashboard/
 
 ### Top Bar (Sticky)
 
-- Left: SignalTrace logo + brand name
+- Left: signalproof logo + brand name
 - Center: Global search
 - Right: "Live" badge (pulse), notifications bell, user avatar dropdown
 - App Switcher and Workspace Switcher
