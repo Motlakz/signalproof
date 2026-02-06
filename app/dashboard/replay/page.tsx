@@ -1,4 +1,4 @@
-import { ReplayPage } from "@/components/modules/replay"
+import { ReplayPage } from "@/components/dashboard/replay"
 
 export default function Page() {
   return <ReplayPage />

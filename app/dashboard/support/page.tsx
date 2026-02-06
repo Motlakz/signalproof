@@ -1,4 +1,4 @@
-import { SupportPage } from "@/components/modules/support"
+import { SupportPage } from "@/components/dashboard/support"
 
 export default function Page() {
   return <SupportPage />

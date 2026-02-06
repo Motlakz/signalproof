@@ -32,25 +32,25 @@ import {
 } from "@/components/ui/sidebar"
 
 const mainNav = [
-  { href: "/overview", label: "Overview", icon: LayoutDashboard },
-  { href: "/support", label: "Support", icon: Headset, badge: 3, accentClass: "text-support" },
-  { href: "/feedback", label: "Feedback", icon: MessageSquare, accentClass: "text-feedback" },
-  { href: "/suggestions", label: "Suggestions", icon: Lightbulb, accentClass: "text-suggestions" },
-  { href: "/analytics", label: "Analytics", icon: BarChart3, accentClass: "text-analytics" },
-  { href: "/roadmap", label: "Roadmap", icon: Map, accentClass: "text-roadmap" },
-  { href: "/versions", label: "Versions", icon: Tag },
+  { href: "/dashboard/overview", label: "Overview", icon: LayoutDashboard },
+  { href: "/dashboard/support", label: "Support", icon: Headset, badge: 3, accentClass: "text-support" },
+  { href: "/dashboard/feedback", label: "Feedback", icon: MessageSquare, accentClass: "text-feedback" },
+  { href: "/dashboard/suggestions", label: "Suggestions", icon: Lightbulb, accentClass: "text-suggestions" },
+  { href: "/dashboard/analytics", label: "Analytics", icon: BarChart3, accentClass: "text-analytics" },
+  { href: "/dashboard/roadmap", label: "Roadmap", icon: Map, accentClass: "text-roadmap" },
+  { href: "/dashboard/versions", label: "Versions", icon: Tag },
 ]
 
 const toolsNav = [
-  { href: "/testing", label: "Testing", icon: Terminal },
-  { href: "/mobile-sdk", label: "Mobile SDK", icon: Smartphone },
-  { href: "/web-sdk", label: "Web SDK", icon: Globe },
-  { href: "/replay-center", label: "Replay Center", icon: Play },
+  { href: "/dashboard/testing", label: "Testing", icon: Terminal },
+  { href: "/dashboard/mobile-sdk", label: "Mobile SDK", icon: Smartphone },
+  { href: "/dashboard/web-sdk", label: "Web SDK", icon: Globe },
+  { href: "/dashboard/replay", label: "Replay Center", icon: Play },
 ]
 
 const settingsNav = [
-  { href: "/integrations", label: "Integrations", icon: Puzzle },
-  { href: "/settings", label: "Settings", icon: Settings },
+  { href: "/dashboard/integrations", label: "Integrations", icon: Puzzle },
+  { href: "/dashboard/settings", label: "Settings", icon: Settings },
 ]
 
 export function AppSidebar() {
@@ -63,12 +63,12 @@ export function AppSidebar() {
   return (
     <Sidebar collapsible="icon">
       <SidebarHeader className="px-3 py-4">
-        <Link href="/" className="flex items-center gap-2 group-data-[collapsible=icon]:justify-center">
+        <Link href="/dashboard" className="flex items-center gap-2 group-data-[collapsible=icon]:justify-center">
           <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary">
-            <span className="text-sm font-bold text-primary-foreground font-heading">S</span>
+            <span className="text-sm font-bold text-primary-foreground font-heading">O</span>
           </div>
           <span className="font-heading text-base font-bold text-sidebar-foreground group-data-[collapsible=icon]:hidden">
-            SignalTrace
+            OpsHub
           </span>
         </Link>
       </SidebarHeader>
