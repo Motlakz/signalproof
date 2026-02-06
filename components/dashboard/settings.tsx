@@ -31,7 +31,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-import { PageHeader } from "@/components/page-header"
+import { PageHeader } from "@/components/layout/page-header"
 import { useApp } from "@/lib/app-context"
 import { teamMembers, workspaces } from "@/lib/mock-data"
 
