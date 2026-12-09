@@ -5,7 +5,7 @@ import { z } from 'zod';
 
 // Placeholder schemas - will be implemented in Phase 3
 
-export const ticketSchema = z.object({
+const ticketSchema = z.object({
   id: z.string(),
   title: z.string(),
   description: z.string(),
@@ -16,7 +16,7 @@ export const ticketSchema = z.object({
   updatedAt: z.string(),
 });
 
-export const feedbackSchema = z.object({
+const feedbackSchema = z.object({
   id: z.string(),
   rating: z.number().min(1).max(5),
   content: z.string(),
@@ -24,7 +24,7 @@ export const feedbackSchema = z.object({
   createdAt: z.string(),
 });
 
-export const suggestionSchema = z.object({
+const suggestionSchema = z.object({
   id: z.string(),
   title: z.string(),
   description: z.string(),
@@ -34,7 +34,7 @@ export const suggestionSchema = z.object({
   createdAt: z.string(),
 });
 
-export const decisionSchema = z.object({
+const decisionSchema = z.object({
   id: z.string(),
   title: z.string(),
   description: z.string(),

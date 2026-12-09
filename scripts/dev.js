@@ -4,7 +4,7 @@ const { spawn, execSync } = require("node:child_process");
 const path = require("node:path");
 const fs = require("node:fs");
 
-const port = Number(process.argv[2] || 3000);
+const port = Number(process.argv[2] || 3001);
 const rootDir = path.join(__dirname, "..");
 const appDir = path.join(rootDir, "apps", "dashboard");
 const systemRoot = process.env.SystemRoot || "C:\\Windows";
